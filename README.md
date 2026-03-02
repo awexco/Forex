@@ -1,5 +1,12 @@
 # tg-sync
 
+🚀 Telepítés más gépen:
+git clone https://github.com/awexco/Forex.git
+cd Forex
+./install.sh
+tg-sync setup
+tg-sync web
+
 Telegram csatornák szinkronizálása és osztályozása webes felületen keresztül.
 
 ## Funkciók
